@@ -1,7 +1,16 @@
 {
   "updated": "2026-12-04",
-  "count": 56,
+  "count": 57,
   "items": [
+    {
+      "version": "1.9.31",
+      "tag": "v1.9.31",
+      "size": 673722,
+      "date": "2026-12-04",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.31/YunXu-1.9.31.apk",
+      "notes": "文件传输助手电脑端改为扫码登录：手机 App 扫码确认后进入网页，账号密码登录保留兜底",
+      "sha256": "3a8062f02abad056230563c3574cf6c807f9ee339eb5dd7062cdc41286f4373e"
+    },
     {
       "version": "1.9.30",
       "tag": "v1.9.30",
