@@ -1,7 +1,16 @@
 {
   "updated": "2026-12-05",
-  "count": 60,
+  "count": 61,
   "items": [
+    {
+      "version": "1.9.35",
+      "tag": "v1.9.35",
+      "size": 677818,
+      "date": "2026-12-05",
+      "url": "https://raw.githubusercontent.com/180lisilence/yunshen-apks/main/apk/YunXu-1.9.35.apk",
+      "notes": "深色主题可读性修复：暗夜黑主色与辅助文字提亮；关于页版本号、隐私政策、用户协议与官网按钮在深色背景下清晰可辨；登录设备说明文字提亮",
+      "sha256": "5e066a6372e45eb4ed7b7a7b20818a50bf066157ee0bccc34c298d54a1edf335"
+    },
     {
       "version": "1.9.34",
       "tag": "v1.9.34",
