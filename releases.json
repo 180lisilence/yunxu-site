@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-04",
-  "count": 56,
+  "count": 55,
   "items": [
     {
       "version": "1.9.29",
@@ -8,17 +8,8 @@
       "size": 673722,
       "date": "2026-12-04",
       "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.29/YunXu-1.9.29.apk",
-      "notes": "官网入口切换到 GitHub Pages 静态站点；关于页与反馈页链接更新",
-      "sha256": "54a5391bba000d4dd5fd29dcec6a5f5b9bb44576664d9b3bd391065a42406b6c"
-    },
-    {
-      "version": "1.9.28",
-      "tag": "v1.9.28",
-      "size": 673722,
-      "date": "2026-12-04",
-      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.28/YunXu-1.9.28.apk",
-      "notes": "QQ 风格一键登录；暗黑模式对比度提亮；Tab 选中下划线；密码明文切换与规则常驻校验；底部离线账号入口精简",
-      "sha256": "add33e8d94c82e0d2ba7a168caf03f451f620ab0b596a1a132e08407e0e1fdad"
+      "notes": "官网入口切换 GitHub Pages；注册模式下密码规则与确认密码框显隐修正",
+      "sha256": "c0721379894fb51c875e6b5b2adc20cfddec11a53d9d13f69f8cb6627c7baf3d"
     },
     {
       "version": "2.0.0",
