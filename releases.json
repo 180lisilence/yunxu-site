@@ -1,7 +1,16 @@
 {
   "updated": "2026-12-05",
-  "count": 59,
+  "count": 60,
   "items": [
+    {
+      "version": "1.9.34",
+      "tag": "v1.9.34",
+      "size": 677818,
+      "date": "2026-12-05",
+      "url": "https://raw.githubusercontent.com/180lisilence/yunshen-apks/main/apk/YunXu-1.9.34.apk",
+      "notes": "消息发送状态可见：自己发出的消息下方标注发送中/已上云/发送失败；失败条目点击即可立即重发，复用同一幂等 ID 不产生重复消息；已上云消息显示已读/未读",
+      "sha256": "0f4ac53edb7ba78b5c3cba4e7537b68114b5954111c92ff95b9f7d4760eedba0"
+    },
     {
       "version": "1.9.33",
       "tag": "v1.9.33",
