@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>云叙 · 隐私政策</title>
+<style>
+  :root{--paper:#F7F3EC;--ink:#22302F;--dai:#2B5A5E;--dai-dark:#1F4447;--sub:#8B9793;--line:rgba(43,90,94,.16)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--paper);color:var(--ink);font-family:"Songti SC","Noto Serif CJK SC",Georgia,serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:720px;margin:0 auto;padding:64px 24px 80px}
+  h1{font-size:30px;color:var(--dai-dark);letter-spacing:.1em;font-weight:600}
+  .sub{margin-top:10px;font-size:12px;color:var(--sub);letter-spacing:.08em}
+  h2{margin-top:36px;font-size:16px;color:var(--dai-dark);letter-spacing:.06em}
+  p,li{margin-top:10px;font-size:14px;color:var(--ink)}
+  li{margin-left:18px}
+  .box{margin-top:20px;padding:16px 18px;background:#fff;border:1px solid var(--line);border-radius:12px;font-size:13px;color:var(--dai-dark)}
+  a{color:var(--dai)}
+  footer{margin-top:48px;padding-top:20px;border-top:1px dashed var(--line);font-size:12px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>云叙隐私政策</h1>
+  <div class="sub">生效日期：2026-12-01　适用版本：1.9.17 起　运营方：云叙（个人自建服务）</div>
+
+  <div class="box">
+    一句话说明：云叙是个人自建的小范围聊天工具，不是商业平台。你发的内容只有你和对话对象能看到（服务端管理员技术上可读取），
+    <b>传输与存储都没有加密</b>，请不要用它传递身份证、银行卡、密码这类敏感信息。
+  </div>
+
+  <h2>一、我们收集哪些信息</h2>
+  <p>只收集让聊天能跑起来所必需的信息：</p>
+  <ul>
+    <li>账号信息：账号名（云叙号）、昵称、密码的加盐哈希（不保存明文密码）；</li>
+    <li>消息内容：单聊与群聊的文本、图片、语音文件，以及发送时间、已读时间；</li>
+    <li>设备信息：设备标识、机型、系统版本、最近活跃时间，用于登录校验与「登录设备管理」；</li>
+    <li>运行日志：登录、注册、发消息、设备退出、更新检查等动作记录（不含消息正文），用于排查问题与安全审计；</li>
+    <li>崩溃信息：崩溃堆栈与版本号，用于修 bug。</li>
+  </ul>
+
+  <h2>二、我们不收集什么</h2>
+  <ul>
+    <li>不读取通讯录、不读取短信、不读取相册中的其他照片（只在你自己选择发图/发文件时访问你选中的那一个文件）；</li>
+    <li>不采集地理位置；</li>
+    <li>不接入任何第三方广告、统计或推送 SDK；</li>
+    <li>不做用户画像，不做内容推荐商业化。</li>
+  </ul>
+
+  <h2>三、信息如何存储</h2>
+  <p>全部数据存放在运营方自有的服务器（中国大陆）上：数据库为 SQLite，图片与语音以文件形式保存在同一台服务器的数据目录。
+  审计日志默认保留 90 天，超期自动清理；消息在你主动删除或账号注销前一直保留。</p>
+
+  <h2>四、加密与安全现状（重要）</h2>
+  <p>当前版本：<b>传输未启用 TLS（明文 HTTP）</b>，<b>服务端以明文存储消息，不做端到端加密</b>。
+  这意味着在网络链路被监听、或服务器被入侵的情况下，消息可能被第三方看到。运营方已通过最小权限、审计日志、每日数据库备份降低风险，
+  但无法承诺等同于商业 IM 的加密等级。请自行判断内容敏感程度。</p>
+
+  <h2>五、信息如何共享</h2>
+  <p>除以下情形外，不向任何第三方提供你的信息：</p>
+  <ul>
+    <li>你自己选择把内容发给对话对象（这是聊天的必要过程）；</li>
+    <li>依据法律法规或监管机关的要求；</li>
+    <li>为修复线上故障，运营方在服务器上排查日志（仅限必要范围）。</li>
+  </ul>
+
+  <h2>六、你的权利</h2>
+  <ul>
+    <li>查看与更正：在「印记 - 个人信息」查看昵称与云叙号，可自行修改；</li>
+    <li>删除：聊天记录可在会话内删除，文件可在传输助手中删除；</li>
+    <li>注销：可联系运营方申请删除账号及其消息、文件（注销不可恢复）；</li>
+    <li>撤回授权：可随时在系统设置里关闭相机、存储、麦克风权限，关闭后对应功能不可用但不影响其他功能。</li>
+  </ul>
+
+  <h2>七、未成年人</h2>
+  <p>云叙面向成年人及熟人小圈子使用。未满 14 周岁请勿使用；如发现未成年人使用，运营方会删除账号与数据。</p>
+
+  <h2>八、政策变更与联系方式</h2>
+  <p>政策有实质变更时会在官网与本页更新，并在版本说明中提示。联系渠道：官网「关于」页给出的站点地址，或应用内「印记 - 关于云叙」。</p>
+
+  <footer>本页为自制说明文本，用于向使用者如实告知数据处理方式；不构成法律意见。</footer>
+</div>
+</body>
+</html>
