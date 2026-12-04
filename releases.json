@@ -1,0 +1,501 @@
+{
+  "updated": "2026-12-04",
+  "count": 55,
+  "items": [
+    {
+      "version": "1.9.28",
+      "tag": "v1.9.28",
+      "size": 673722,
+      "date": "2026-12-04",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.28/YunXu-1.9.28.apk",
+      "notes": "QQ 风格一键登录；暗黑模式对比度提亮；Tab 选中下划线；密码明文切换与规则常驻校验；底部离线账号入口精简",
+      "sha256": "add33e8d94c82e0d2ba7a168caf03f451f620ab0b596a1a132e08407e0e1fdad"
+    },
+    {
+      "version": "2.0.0",
+      "tag": "v2.0.0",
+      "size": 669626,
+      "date": "2026-12-02",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v2.0.0/YunXu-2.0.0.apk",
+      "notes": "2.0 收官版：新增结束弹窗（首次进入弹一次），说明本版改动；版本号升至 2.0.0",
+      "sha256": "2e38010e70500369cfcb31760f4b0c54a0603a9b761bb1770cd7f77971075b4c"
+    },
+    {
+      "version": "1.9.26",
+      "tag": "v1.9.26",
+      "size": 669626,
+      "date": "2026-12-02",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.26/YunXu-1.9.26.apk",
+      "notes": "",
+      "sha256": "18c2f72b491316a8442db834f8a5ebfa84dadc59d1299eafb98c1feb4367fe78"
+    },
+    {
+      "version": "1.9.25",
+      "tag": "v1.9.25",
+      "size": 669626,
+      "date": "2026-12-02",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.25/YunXu-1.9.25.apk",
+      "notes": "",
+      "sha256": "bda5fbf6a52fed2dc155d9fcebe93cefa521a378796aba14c533c494e6406551"
+    },
+    {
+      "version": "1.9.24",
+      "tag": "v1.9.24",
+      "size": 665530,
+      "date": "2026-12-02",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.24/YunXu-1.9.24.apk",
+      "notes": "",
+      "sha256": "f150797efa9093fcb36c309dd6ea03dd7c0ae505534c85ebfc115ab64c06b1e3"
+    },
+    {
+      "version": "1.9.23",
+      "tag": "v1.9.23",
+      "size": 665530,
+      "date": "2026-12-02",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.23/YunXu-1.9.23.apk",
+      "notes": "",
+      "sha256": "677823f2dfc8e98363a1fa107c1d496f5f0014d0cde96375e2cd74b3958a085f"
+    },
+    {
+      "version": "1.9.22",
+      "tag": "v1.9.22",
+      "size": 661434,
+      "date": "2026-12-02",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.22/YunXu-1.9.22.apk",
+      "notes": "",
+      "sha256": "10e684c483255511af0832d22c3890d2d5615e7ac66843e59150c7ead9b45905"
+    },
+    {
+      "version": "1.9.21",
+      "tag": "v1.9.21",
+      "size": 661434,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.21/YunXu-1.9.21.apk",
+      "notes": "",
+      "sha256": "ef95b1e55740042c2241337702a5d995bf0e3ea350574b5a0fa379f3e9975b36"
+    },
+    {
+      "version": "1.9.20",
+      "tag": "v1.9.20",
+      "size": 661434,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.20/YunXu-1.9.20.apk",
+      "notes": "",
+      "sha256": "9b9087a5490e9b86595e957237c142aefff52e412d3ff02c7b36e4a1566445e3"
+    },
+    {
+      "version": "1.9.19",
+      "tag": "v1.9.19",
+      "size": 661434,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.19/YunXu-1.9.19.apk",
+      "notes": "",
+      "sha256": "60e6499f5da18ec2164fbef206a2528f91fd4a2bb4230fca8db01eb6211f397f"
+    },
+    {
+      "version": "1.9.18",
+      "tag": "v1.9.18",
+      "size": 661434,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.18/YunXu-1.9.18.apk",
+      "notes": "",
+      "sha256": "3010728ea5a57f2e2df64faff836a382eaa8831af688fefb0b83f6eecf44674b"
+    },
+    {
+      "version": "1.9.17",
+      "tag": "v1.9.17",
+      "size": 661434,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.17/YunXu-1.9.17.apk",
+      "notes": "",
+      "sha256": "cb6dade0c9a30c8c2e55174336d70e7c1a8633d5ab0562b5db83862469ec1347"
+    },
+    {
+      "version": "1.9.16",
+      "tag": "v1.9.16",
+      "size": 657338,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.16/YunXu-1.9.16.apk",
+      "notes": "语音消息/已读回执/@提醒 + 絮语搜索框去重、友邻分类区居中；签名库移出 build/ 到 keys/",
+      "sha256": "33b8ed606b29ab43c64f1907bd597e4b9a1825c222ab3d6da08077b213c92447"
+    },
+    {
+      "version": "1.9.15",
+      "tag": "v1.9.15",
+      "size": 653242,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.15/YunXu-1.9.15.apk",
+      "notes": "",
+      "sha256": "44d51ef1937597d3763a7d1314974d186ce2dfa7a5007d33ce83fe9dd41d0a86"
+    },
+    {
+      "version": "1.9.14",
+      "tag": "v1.9.14",
+      "size": 653242,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.14/YunXu-1.9.14.apk",
+      "notes": "",
+      "sha256": "fab356a151770aec919765e33b7396e2852c18fb569be6e27f9659665956cc03"
+    },
+    {
+      "version": "1.9.13",
+      "tag": "v1.9.13",
+      "size": 645050,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.13/YunXu-1.9.13.apk",
+      "notes": "1.被其他设备退出后可识别：被踢设备立刻提示「你已被下线」，不再静默重登；2.设备列表显示系统版本与设备指纹；3.被踢设备重新输入密码登录即自动解除限制；4.长轮询改为每轮独立查询，50 并发实测 2.3 秒全部唤醒",
+      "sha256": "afea8f6ef77fffac424ba72ca641df8a29eebfdc30b41a467c7df1612205d980"
+    },
+    {
+      "version": "1.9.12",
+      "tag": "v1.9.12",
+      "size": 645050,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.12/YunXu-1.9.12.apk",
+      "notes": "1.长轮询推送：新消息即时到；2.断网消息进待发送队列，联网自动补发；3.云泉收藏云端同步；4.修复登录凭证仅60秒有效的老问题",
+      "sha256": "19ac800153b2d7dbfca64d23e58755fb75622baa240b05b488408d9c7bbc8313"
+    },
+    {
+      "version": "1.9.11",
+      "tag": "v1.9.11",
+      "size": 645050,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.11/YunXu-1.9.11.apk",
+      "notes": "1.群聊：发起群聊与群消息；2.与手机/网页端同源消息同步；3.登录设备管理可退出其他设备；4.自适应图标",
+      "sha256": "1cdab950b5ee2e1ad54fa0317c65296d4a3c22956d6295fac0febd17f59b64b4"
+    },
+    {
+      "version": "1.9.10",
+      "tag": "v1.9.10",
+      "size": 460097,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.10/YunXu-1.9.10.apk",
+      "notes": "新图标：对话双气泡；修复桌面图标识别",
+      "sha256": "a005a617dd914cf06b01de4946b72ea6f566cafe0e47b775a3a8e0f6e098a78b"
+    },
+    {
+      "version": "1.9.9",
+      "tag": "v1.9.9",
+      "size": 320065,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.9/YunXu-1.9.9.apk",
+      "notes": "1.聊天输入框加表情面板；2.设置可调聊天字号；3.聊天图片长按保存到相册",
+      "sha256": "089b4408e0bd03c752061b943c1881853715f2d9bb4682be5dcc44fb10603354"
+    },
+    {
+      "version": "1.9.8",
+      "tag": "v1.9.8",
+      "size": 320065,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.8/YunXu-1.9.8.apk",
+      "notes": "1.絮语顶部新增会话/消息搜索；2.聊天按时间插入分隔；3.云泉图片条目可直接预览",
+      "sha256": "818e0e2d07460b3b793c183d6151c0b76357ee8123cacb70b7ab6930fc1f4974"
+    },
+    {
+      "version": "1.9.7",
+      "tag": "v1.9.7",
+      "size": 320065,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.7/YunXu-1.9.7.apk",
+      "notes": "修复深色主题下进入页面反复重绘导致的闪屏",
+      "sha256": "0a7aa1019457de3f8f33f27120b6c8f51cd404fd8cd0bdc242c5247e89f43302"
+    },
+    {
+      "version": "1.9.6",
+      "tag": "v1.9.6",
+      "size": 320065,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.6/YunXu-1.9.6.apk",
+      "notes": "关于页新增「官方网站」入口，可直接跳转云叙官网",
+      "sha256": "f440b8163cf8b57e7f4a44fe3becca7b3afc471bdfb20d034cd8767fd10b5b34"
+    },
+    {
+      "version": "1.9.5",
+      "tag": "v1.9.5",
+      "size": 320065,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.5/YunXu-1.9.5.apk",
+      "notes": "1.支持自定义云叙号；2.会话置顶/免打扰；3.外观跟随系统；4.清除缓存；5.消息撤回/转发；6.云泉搜索",
+      "sha256": "fa5c2db24af5a543352bdbdc7d7c8a832de59f0c881c4d6576057df613a5af55"
+    },
+    {
+      "version": "1.9.4",
+      "tag": "v1.9.4",
+      "size": 315969,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.4/YunXu-1.9.4.apk",
+      "notes": "会话置顶/免打扰、外观跟随系统、清除缓存",
+      "sha256": "b2a52afcccbc68e68f07e7531401c172c78118e4d3aa71f1357da455b0a66803"
+    },
+    {
+      "version": "1.9.3",
+      "tag": "v1.9.3",
+      "size": 315969,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.3/YunXu-1.9.3.apk",
+      "notes": "消息撤回与转发、云泉搜索、recalled 列迁移",
+      "sha256": "71d715707129bffa4de67e7412d82e4be2fbba23da4f2f5d9cfd0e5db6297574"
+    },
+    {
+      "version": "1.9.2",
+      "tag": "v1.9.2",
+      "size": 315969,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.2/YunXu-1.9.2.apk",
+      "notes": "OTA 断点续传/灰度分桶/崩溃上报与鉴权面板；卡片化入口、印记头卡、水墨云空态",
+      "sha256": "e0615dd1667e8d103bfd03f574c0286167af1da7d95fa77dd23757f685540c64"
+    },
+    {
+      "version": "1.9.1",
+      "tag": "v1.9.1",
+      "size": 311873,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.1/YunXu-1.9.1.apk",
+      "notes": "OTA 断点续传/灰度分桶/崩溃上报与鉴权面板；卡片化入口、印记头卡、水墨云空态",
+      "sha256": "d399d988ddb56b8cadb99eb4fb246d0f01fa5efb65e946f781d4d9e9a081a324"
+    },
+    {
+      "version": "1.9.0",
+      "tag": "v1.9.0",
+      "size": 311873,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.0/YunXu-1.9.0.apk",
+      "notes": "AboutActivity 二级页只显示版本号",
+      "sha256": "94681ad0715368309c3e84c672be66f5637e0c4b6d2be205100a2d0bc5e80496"
+    },
+    {
+      "version": "1.8.9",
+      "tag": "v1.8.9",
+      "size": 311873,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.8.9/YunXu-1.8.9.apk",
+      "notes": "会话卡片化、印记录头卡+印章、PaperDrawable 云纹水印",
+      "sha256": "36c9dfbe3632fdd5a8b96ecb4a372266d65313886bfafe03d17ff30f1843e24c"
+    },
+    {
+      "version": "1.8.8",
+      "tag": "v1.8.8",
+      "size": 311873,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.8.8/YunXu-1.8.8.apk",
+      "notes": "自绘云纹渐变头像 CloudAvatar；宣纸渐变底 UiKit.paper",
+      "sha256": "d224f71d379532aae9b9d7ef58f242d7a12ba36655ee5b4feaae887c09a66940"
+    },
+    {
+      "version": "1.8.7",
+      "tag": "v1.8.7",
+      "size": 311873,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.8.7/YunXu-1.8.7.apk",
+      "notes": "原创图标重绘 + 渐变头像 + 水墨云空态",
+      "sha256": "3a22834c40d511e0eeb9087bc3aa9b944d51936288654d718840022b9b9b2178"
+    },
+    {
+      "version": "1.8.6",
+      "tag": "v1.8.6",
+      "size": 311873,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.8.6/YunXu-1.8.6.apk",
+      "notes": "原创 UI（宣纸黛青配色/悬浮圆角底栏/卡片分行/衬线标题/页签更名）",
+      "sha256": "9a0d55fa31f796cbf1cc1efe5675e80087a6a0fb11bd41c52fc4b6fc6e7710f0"
+    },
+    {
+      "version": "1.8.5",
+      "tag": "v1.8.5",
+      "size": 307777,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.8.5/YunXu-1.8.5.apk",
+      "notes": "退出登录移入设置页",
+      "sha256": "f9e73a2f11bc3f8c86cc1cf38e98a0e6e0099543161f2544222f1063d549aec9"
+    },
+    {
+      "version": "1.8.4",
+      "tag": "v1.8.4",
+      "size": 307777,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.8.4/YunXu-1.8.4.apk",
+      "notes": "我页重构（设置二级页/个人信息/云泉收藏/流觞曲水），聊天长按收藏，配图改名记录此刻",
+      "sha256": "e5d38c15ae876acea3706d02370fbbf9078580ff4ebbebfaf412f25500a964a2"
+    },
+    {
+      "version": "1.8.3",
+      "tag": "v1.8.3",
+      "size": 307777,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.8.3/YunXu-1.8.3.apk",
+      "notes": "登录/注册改后台线程修复 NetworkOnMainThread；错误文案可读化；品牌文案去除第三方产品名",
+      "sha256": "4dcdb9838a0d21fe173457b846167e93f6d562b6c06790bc50f18c3c3b65f113"
+    },
+    {
+      "version": "1.8.2",
+      "tag": "v1.8.2",
+      "size": 303681,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.8.2/YunXu-1.8.2.apk",
+      "notes": "修复通讯录去登录云端跳回主页的死循环（登录页 switch 模式 + 切换模式不回退本机账号）",
+      "sha256": "24ff52102254dce2d56c2d166ffe6139a98d757f64fd7cd861e466b85b6ab015"
+    },
+    {
+      "version": "1.8.1",
+      "tag": "v1.8.1",
+      "size": 303681,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.8.1/YunXu-1.8.1.apk",
+      "notes": "修复顶栏加号图标被拉伸成巨大十字（IconView 固定测量 + 显式 24dp 布局）",
+      "sha256": "d80110cb3cfe2cc904d1f64097bc40e9b01e96be846522a8169a157953bc1265"
+    },
+    {
+      "version": "1.8.0",
+      "tag": "v1.8.0",
+      "size": 303681,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.8.0/YunXu-1.8.0.apk",
+      "notes": "头像上传/聊天发图/朋友圈配图/传输助手发文本/OTA进度条/修改密码",
+      "sha256": "21c18d04e611d27e4e444ae765572c326d06c556e70935514acd81314e682dc7"
+    },
+    {
+      "version": "1.7.0",
+      "tag": "v1.7.0",
+      "size": 303681,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.7.0/YunXu-1.7.0.apk",
+      "notes": "UI 打磨（自绘图标、分组、空状态、术语清理、隐藏IP、固定退出、搜索栏、加号菜单、沉浸状态栏）",
+      "sha256": "5d47ed0cdbd6a8ab4e572c01ba278478d69ce87285b6fbddba242c629961bd28"
+    },
+    {
+      "version": "1.6.0",
+      "tag": "v1.6.0",
+      "size": 295489,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.6.0/YunXu-1.6.0.apk",
+      "notes": "发现页五入口可用 + 云端登录自愈 + 通道/关于页 + zxing 扫码",
+      "sha256": "85d7cc10c2dc64069acc2c1bfaee95e3787e5da604602fc312c4d6676045b8fe"
+    },
+    {
+      "version": "1.5.0",
+      "tag": "v1.5.0",
+      "size": 57921,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.5.0/YunXu-1.5.0.apk",
+      "notes": "文件传输助手（服务端 /api/files + 网页 /transfer + App 入口）",
+      "sha256": "e45cefc4fee5169af7d2e44e18789c2d360ef26dc5d30a8a0f56a2090d1bca25"
+    },
+    {
+      "version": "1.4.1",
+      "tag": "v1.4.1",
+      "size": 57921,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.4.1/YunXu-1.4.1.apk",
+      "notes": "服务端会话持久化",
+      "sha256": "584f131f29ec9cf446e7f20e6a2e25033c9820bd1cdd9f283e7c5ef50c8cc13f"
+    },
+    {
+      "version": "1.4.0",
+      "tag": "v1.4.0",
+      "size": 57921,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.4.0/YunXu-1.4.0.apk",
+      "notes": "服务端(账号/好友/朋友圈) + 通讯录改为好友分类 + 朋友圈页 + 构建改造",
+      "sha256": "eee4d56996d4b421a8cdecc82b4fde856f6497d68340ccc345124a43478c9fe1"
+    },
+    {
+      "version": "1.3.1",
+      "tag": "v1.3.1",
+      "size": 49729,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.3.1/YunXu-1.3.1.apk",
+      "notes": "默认更新源指向 59.110.105.227:8080，附 OTA 服务器部署脚本",
+      "sha256": "0704f6128934c5ff892aeaf4834c2c7fc6c22735c82de42dc457457e413b97a5"
+    },
+    {
+      "version": "1.3.0",
+      "tag": "v1.3.0",
+      "size": 49729,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.3.0/YunXu-1.3.0.apk",
+      "notes": "改名、17 套内置主题、自建登录、应用内更新 OTA",
+      "sha256": "b9729fa5edd349d408c645d6b26da6e679d6ee0893a15573fd27693e073e5998"
+    },
+    {
+      "version": "1.2.5",
+      "tag": "v1.2.5",
+      "size": 49729,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.2.5/PiLiao-1.2.5.apk",
+      "notes": "",
+      "sha256": "923c5d02eb582f20f88c0d3851a553cce7fbba7b7cb207e83813c9026db5c7a2"
+    },
+    {
+      "version": "1.2.4",
+      "tag": "v1.2.4",
+      "size": 49729,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.2.4/PiLiao-1.2.4.apk",
+      "notes": "",
+      "sha256": "edb082f3cbbcddb0909ef3bbd1af02472edffbabda14d165a82ff2450e6fd913"
+    },
+    {
+      "version": "1.2.3",
+      "tag": "v1.2.3",
+      "size": 49729,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.2.3/PiLiao-1.2.3.apk",
+      "notes": "",
+      "sha256": "7bd5d335699f4d6ab5362a64faf6efc47d4978cdf3c3be079e2341a61271ed8b"
+    },
+    {
+      "version": "1.2.2",
+      "tag": "v1.2.2",
+      "size": 49729,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.2.2/PiLiao-1.2.2.apk",
+      "notes": "",
+      "sha256": "8b322965ef0f5ab5aec4db5f0df4dbab90b349d8dbf5106c43113a8ce4ffb13e"
+    },
+    {
+      "version": "1.2.1",
+      "tag": "v1.2.1",
+      "size": 49729,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.2.1/PiLiao-1.2.1.apk",
+      "notes": "",
+      "sha256": "17c21cd02da92aeb6332b244ea7b33d05d2e4aba518188e037d52c490ea7843a"
+    },
+    {
+      "version": "1.2.0",
+      "tag": "v1.2.0",
+      "size": 45633,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.2.0/PiLiao-1.2.0.apk",
+      "notes": "",
+      "sha256": "d629e4eed1e35973bd1f7bd97e5fbe1802a67944338eb9e8d2623e206fda8048"
+    },
+    {
+      "version": "1.1.1",
+      "tag": "v1.1.1",
+      "size": 41537,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.1.1/PiLiao-1.1.1.apk",
+      "notes": "",
+      "sha256": "1461f0c85eb1fc023b4b4f6215321e29614c893c08a11739dfb081911f560be3"
+    },
+    {
+      "version": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 41537,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.1.0/PiLiao-1.1.0.apk",
+      "notes": "",
+      "sha256": "41b4d368018de10b63b922f0af74c186fc85bcfd4d62fae59ecea7d80a6ba253"
+    },
+    {
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "size": 41537,
+      "date": "2026-12-01",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.0.0/PiLiao-1.0.0.apk",
+      "notes": "",
+      "sha256": "2a0c956f7ab949fbea423bf0427fdd80171b5a9ac51bbac0f00bea8741a07466"
+    }
+  ]
+}
