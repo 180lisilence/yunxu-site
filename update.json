@@ -1,0 +1,9 @@
+{
+  "versionCode": 56,
+  "versionName": "1.9.28",
+  "apk": "/YunXu-1.9.28.apk",
+  "sha256": "add33e8d94c82e0d2ba7a168caf03f451f620ab0b596a1a132e08407e0e1fdad",
+  "size": 673722,
+  "notes": "QQ 风格一键登录；暗黑模式对比度提亮；Tab 选中下划线；密码明文切换与规则常驻校验；底部离线账号入口精简",
+  "builtAt": "2026-12-04 02:11:48"
+}
