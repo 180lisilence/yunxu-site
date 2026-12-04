@@ -121,7 +121,7 @@
     </dl>
     <div class="dl">
       <a class="btn main" id="dlBtn" href="https://github.com/180lisilence/yunxu/releases">下载最新版本</a>
-      <a class="btn" href="/docs/site/update.json">查看更新清单</a>
+      <a class="btn" href="update.json">查看更新清单</a>
     </div>
     <p class="note">安装前请在系统设置中允许「安装未知来源应用」；云叙签名固定，可直接覆盖升级，聊天记录保留。</p>
   </section>
@@ -152,14 +152,14 @@
     <div class="mark">云 叙 · 絮语 友邻 寻踪 印记</div>
     <div>本站由云叙自建更新通道提供静态服务 · 仅分发自有应用</div>
     <div style="margin-top:10px;font-size:12px">
-      <a href="/docs/site/privacy.html" style="color:var(--dai);margin-right:14px">隐私政策</a>
-      <a href="/docs/site/terms.html" style="color:var(--dai)">用户协议</a>
+      <a href="privacy.html" style="color:var(--dai);margin-right:14px">隐私政策</a>
+      <a href="terms.html" style="color:var(--dai)">用户协议</a>
     </div>
   </footer>
 </div>
 
 <script>
-fetch('/docs/site/update.json', {cache:'no-store'})
+fetch('update.json', {cache:'no-store'})
   .then(function (r) { return r.json(); })
   .then(function (j) {
     document.getElementById('verBadge').textContent = 'v' + j.versionName + ' · code ' + j.versionCode;
@@ -174,7 +174,7 @@ fetch('/docs/site/update.json', {cache:'no-store'})
     document.getElementById('verBadge').textContent = '更新清单暂不可用';
   });
 
-fetch('/docs/site/releases.json', {cache:'no-store'})
+fetch('releases.json', {cache:'no-store'})
   .then(function (r) { return r.json(); })
   .then(function (j) {
     var items = (j.items || []).slice();
