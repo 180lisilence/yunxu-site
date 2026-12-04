@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>云叙 · 官方网站</title>
+<meta name="description" content="云叙，一款宣纸黛青风格的原生即时通讯客户端。">
+<style>
+  :root{
+    --paper:#F7F3EC; --ink:#22302F; --dai:#2B5A5E; --dai-dark:#1F4447;
+    --gold:#C8A24B; --sub:#8B9793; --line:rgba(43,90,94,.16); --card:#FFFFFF;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+    -webkit-font-smoothing:antialiased; line-height:1.7;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
+  header{padding:72px 0 40px;text-align:center;position:relative}
+  header::after{
+    content:"";display:block;width:64px;height:1px;background:var(--line);margin:36px auto 0
+  }
+  h1{font-size:52px;letter-spacing:.22em;font-weight:600;color:var(--dai-dark)}
+  .en{margin-top:10px;font-size:11px;letter-spacing:.42em;color:var(--sub);
+      font-family:-apple-system,"Helvetica Neue",Arial,sans-serif}
+  .lead{margin-top:28px;font-size:15px;color:var(--sub);line-height:2}
+  .badge{
+    display:inline-block;margin-top:22px;padding:6px 14px;font-size:12px;
+    color:var(--dai);border:1px solid var(--line);border-radius:999px;background:#fff
+  }
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-size:20px;font-weight:600;color:var(--dai-dark);letter-spacing:.08em;margin-bottom:26px}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;
+  }
+  .card .k{font-size:17px;color:var(--dai-dark);letter-spacing:.12em}
+  .card .d{margin-top:8px;font-size:13px;color:var(--sub);line-height:1.9}
+  .pill{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+  .pill span{
+    font-size:12px;color:var(--dai);border:1px solid var(--line);border-radius:8px;
+    padding:5px 10px;background:#fff
+  }
+  dl{margin-top:8px}
+  dl div{
+    display:flex;justify-content:space-between;gap:16px;padding:14px 0;
+    border-bottom:1px dashed var(--line);font-size:13px
+  }
+  dl div dt{color:var(--sub);white-space:nowrap}
+  dl div dd{color:var(--ink);text-align:right}
+  .dl{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:12px;
+    font-size:14px;text-decoration:none;border:1px solid var(--dai);
+    color:var(--dai);background:transparent;letter-spacing:.06em
+  }
+  .btn.main{background:var(--dai);color:#fff;border-color:var(--dai)}
+  .btn:hover{opacity:.86}
+  .note{margin-top:14px;font-size:12px;color:var(--sub)}
+  ul.log{list-style:none;margin-top:4px}
+  ul.log li{
+    padding:12px 0;border-bottom:1px dashed var(--line);font-size:13px;color:var(--ink)
+  }
+  ul.log li b{color:var(--dai);font-weight:600;margin-right:10px}
+  footer{padding:48px 0 64px;text-align:center;color:var(--sub);font-size:12px;line-height:2}
+  footer .mark{color:var(--gold);letter-spacing:.3em;font-size:11px}
+  @media (max-width:560px){
+    h1{font-size:38px}
+    .grid{grid-template-columns:1fr}
+    header{padding:52px 0 28px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>云叙</h1>
+    <div class="en">Y U N X U</div>
+    <p class="lead">
+      宣纸为底，黛青为墨。<br>
+      一款自己写的原生即时通讯客户端，四页之间，安放日常言语。
+    </p>
+    <div class="badge" id="verBadge">正在读取版本…</div>
+  </header>
+
+  <section>
+    <h2>四页</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="k">絮语</div>
+        <div class="d">会话与消息，长按可撤回、转发、收藏入云泉。</div>
+      </div>
+      <div class="card">
+        <div class="k">友邻</div>
+        <div class="d">通讯录与笔记分类，好友、申请、备注一并收拢。</div>
+      </div>
+      <div class="card">
+        <div class="k">寻踪</div>
+        <div class="d">流觞曲水、云泉、文件传输、扫一扫与更新通道。</div>
+      </div>
+      <div class="card">
+        <div class="k">印记</div>
+        <div class="d">头像、云叙号、主题与设置，外观可跟随系统。</div>
+      </div>
+    </div>
+    <div class="pill">
+      <span>原生 Java</span><span>零第三方依赖</span><span>本地 SQLite</span>
+      <span>17 套主题</span><span>断点续传升级</span><span>灰度为发布兜底</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>版本</h2>
+    <dl id="verList">
+      <div><dt>当前版本</dt><dd id="dvName">—</dd></div>
+      <div><dt>版本代号</dt><dd id="dvCode">—</dd></div>
+      <div><dt>安装包大小</dt><dd id="dvSize">—</dd></div>
+      <div><dt>校验值 SHA-256</dt><dd id="dvSha" style="font-size:11px;word-break:break-all">—</dd></div>
+    </dl>
+    <div class="dl">
+      <a class="btn main" id="dlBtn" href="https://github.com/180lisilence/yunxu/releases">下载最新版本</a>
+      <a class="btn" href="/docs/site/update.json">查看更新清单</a>
+    </div>
+    <p class="note">安装前请在系统设置中允许「安装未知来源应用」；云叙签名固定，可直接覆盖升级，聊天记录保留。</p>
+  </section>
+
+  <section>
+    <h2>版本与更新</h2>
+    <ul class="log" id="logList">
+      <li>正在读取…</li>
+    </ul>
+    <p class="note">每个版本后面都是该版实际改动，可直接下载对应安装包。</p>
+  </section>
+
+  <section>
+    <h2>安装</h2>
+    <dl>
+      <div><dt>一 · 下载</dt><dd>点上方按钮，得到 YunXu-版本号.apk</dd></div>
+      <div><dt>二 · 允许安装</dt><dd>在系统设置里给浏览器或文件管理器打开「安装未知来源应用」</dd></div>
+      <div><dt>三 · 安装登录</dt><dd>签名固定，覆盖安装不丢聊天记录；进应用后用云端账号登录</dd></div>
+    </dl>
+    <p class="note">
+      支持 Android 5.0 及以上（minSdk 21 / targetSdk 34）。同一账号可多设备登录，
+      在某台设备上「退出」后，那台设备会立刻提示「你已被下线」并回到登录页。
+    </p>
+  </section>
+
+
+  <footer>
+    <div class="mark">云 叙 · 絮语 友邻 寻踪 印记</div>
+    <div>本站由云叙自建更新通道提供静态服务 · 仅分发自有应用</div>
+    <div style="margin-top:10px;font-size:12px">
+      <a href="/docs/site/privacy.html" style="color:var(--dai);margin-right:14px">隐私政策</a>
+      <a href="/docs/site/terms.html" style="color:var(--dai)">用户协议</a>
+    </div>
+  </footer>
+</div>
+
+<script>
+fetch('/docs/site/update.json', {cache:'no-store'})
+  .then(function (r) { return r.json(); })
+  .then(function (j) {
+    document.getElementById('verBadge').textContent = 'v' + j.versionName + ' · code ' + j.versionCode;
+    document.getElementById('dvName').textContent = 'v' + j.versionName;
+    document.getElementById('dvCode').textContent = String(j.versionCode);
+    document.getElementById('dvSize').textContent = Math.round(j.size / 1024) + ' KB';
+    document.getElementById('dvSha').textContent = j.sha256;
+    document.getElementById('dlBtn').setAttribute('href', 'https://github.com/180lisilence/yunxu/releases/tag/v' + j.versionName);
+    document.getElementById('dlBtn').textContent = '下载 v' + j.versionName;
+  })
+  .catch(function () {
+    document.getElementById('verBadge').textContent = '更新清单暂不可用';
+  });
+
+fetch('/docs/site/releases.json', {cache:'no-store'})
+  .then(function (r) { return r.json(); })
+  .then(function (j) {
+    var items = (j.items || []).slice();
+    var log = document.getElementById('logList');
+    if (!items.length) { log.innerHTML = '<li>暂无</li>'; return; }
+    log.innerHTML = '';
+    var old = [];
+    items.forEach(function (v) {
+      var note = (v.notes || '').trim();
+      if (!note) { old.push(v); return; }
+      var kb = Math.round(v.size / 1024);
+      var li = document.createElement('li');
+      li.innerHTML = '<b>' + v.version + '</b>' + note +
+        ' <a href="' + v.url + '" style="color:var(--dai);white-space:nowrap" rel="noopener">下载 ' + kb + ' KB</a>';
+      log.appendChild(li);
+    });
+    if (old.length) {
+      var li2 = document.createElement('li');
+      var links = old.map(function (v) {
+        return '<a href="' + v.url + '" style="color:var(--dai);margin-right:6px" rel="noopener">' + v.version + '</a>';
+      }).join('');
+      li2.innerHTML = '<b>早期归档</b>改名前的 PiLiao 版本（1.0.0–1.2.5）没留下更新记录，安装包仍可下载：' + links;
+      log.appendChild(li2);
+    }
+  })
+  .catch(function () {
+    document.getElementById('logList').innerHTML = '<li>版本列表暂不可用</li>';
+  });
+</script>
+</body>
+</html>
