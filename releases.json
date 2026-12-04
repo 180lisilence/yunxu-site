@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-04",
-  "count": 58,
+  "updated": "2026-12-05",
+  "count": 59,
   "items": [
+    {
+      "version": "1.9.33",
+      "tag": "v1.9.33",
+      "size": 677818,
+      "date": "2026-12-05",
+      "url": "https://raw.githubusercontent.com/180lisilence/yunshen-apks/main/apk/YunXu-1.9.33.apk",
+      "notes": "传输加固：补证书有效期、链签名与主机名校验，保留公钥指纹固定；可靠投递：消息带客户端幂等 ID，服务端按发送方+幂等键去重，断线重发不产生重复消息；本地发送状态可追踪（发送中/已上云/失败）",
+      "sha256": "25010eab94397de92246feb2a36e568c9bfdf0cb9785fd93a8cf43c15418c747"
+    },
     {
       "version": "1.9.32",
       "tag": "v1.9.32",
