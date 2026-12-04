@@ -1,7 +1,16 @@
 {
   "updated": "2026-12-04",
-  "count": 57,
+  "count": 58,
   "items": [
+    {
+      "version": "1.9.32",
+      "tag": "v1.9.32",
+      "size": 677818,
+      "date": "2026-12-04",
+      "url": "https://raw.githubusercontent.com/180lisilence/yunshen-apks/main/apk/YunXu-1.9.32.apk",
+      "notes": "安全加固：修复静态目录路径穿越；token 签名纳入过期时间；记住密码与 E2E 私钥加密落盘；云端业务拒绝不再误回退本机并补回云端入口；OTA 安装前校验签名；明文发送与公钥变更提示；网页文件名转义防 XSS",
+      "sha256": "d0a6739aa8c2e6ee0aeb2d97be0e2dd8d25af150700bd1cc0ca46f818ac1d564"
+    },
     {
       "version": "1.9.31",
       "tag": "v1.9.31",
