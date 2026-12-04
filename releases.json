@@ -1,7 +1,16 @@
 {
   "updated": "2026-12-04",
-  "count": 55,
+  "count": 56,
   "items": [
+    {
+      "version": "1.9.29",
+      "tag": "v1.9.29",
+      "size": 673722,
+      "date": "2026-12-04",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.29/YunXu-1.9.29.apk",
+      "notes": "官网入口切换到 GitHub Pages 静态站点；关于页与反馈页链接更新",
+      "sha256": "54a5391bba000d4dd5fd29dcec6a5f5b9bb44576664d9b3bd391065a42406b6c"
+    },
     {
       "version": "1.9.28",
       "tag": "v1.9.28",
