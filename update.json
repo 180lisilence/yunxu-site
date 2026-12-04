@@ -1,9 +1,9 @@
 {
-  "versionCode": 58,
-  "versionName": "1.9.30",
-  "apk": "/YunXu-1.9.30.apk",
-  "sha256": "bc8738e0d1dc3e5b85f92f609e48acdeb7bd4f903d43dd7af93ba8591adf1119",
+  "versionCode": 59,
+  "versionName": "1.9.31",
+  "apk": "/YunXu-1.9.31.apk",
+  "sha256": "3a8062f02abad056230563c3574cf6c807f9ee339eb5dd7062cdc41286f4373e",
   "size": 673722,
-  "notes": "修复云端注册/登录证书通道；本机回退账号标记待上云，联网后自动补注册云端",
-  "builtAt": "2026-12-04 18:38:16"
+  "notes": "文件传输助手电脑端改为扫码登录：手机 App 扫码确认后进入网页，账号密码登录保留兜底",
+  "builtAt": "2026-12-04 22:42:38"
 }
