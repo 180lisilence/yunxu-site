@@ -1,7 +1,16 @@
 {
   "updated": "2026-12-04",
-  "count": 55,
+  "count": 56,
   "items": [
+    {
+      "version": "1.9.30",
+      "tag": "v1.9.30",
+      "size": 673722,
+      "date": "2026-12-04",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.30/YunXu-1.9.30.apk",
+      "notes": "修复云端注册/登录证书通道；本机回退账号标记待上云，联网后自动补注册云端",
+      "sha256": "bc8738e0d1dc3e5b85f92f609e48acdeb7bd4f903d43dd7af93ba8591adf1119"
+    },
     {
       "version": "1.9.29",
       "tag": "v1.9.29",
