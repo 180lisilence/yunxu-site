@@ -1,9 +1,9 @@
 {
-  "versionCode": 57,
-  "versionName": "1.9.29",
-  "apk": "/YunXu-1.9.29.apk",
-  "sha256": "c0721379894fb51c875e6b5b2adc20cfddec11a53d9d13f69f8cb6627c7baf3d",
+  "versionCode": 58,
+  "versionName": "1.9.30",
+  "apk": "/YunXu-1.9.30.apk",
+  "sha256": "bc8738e0d1dc3e5b85f92f609e48acdeb7bd4f903d43dd7af93ba8591adf1119",
   "size": 673722,
-  "notes": "官网入口切换 GitHub Pages；注册模式下密码规则与确认密码框显隐修正",
-  "builtAt": "2026-12-04 16:40:15"
+  "notes": "修复云端注册/登录证书通道；本机回退账号标记待上云，联网后自动补注册云端",
+  "builtAt": "2026-12-04 18:38:16"
 }
