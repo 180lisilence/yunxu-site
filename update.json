@@ -1,9 +1,9 @@
 {
-  "versionCode": 59,
-  "versionName": "1.9.31",
-  "apk": "/YunXu-1.9.31.apk",
-  "sha256": "3a8062f02abad056230563c3574cf6c807f9ee339eb5dd7062cdc41286f4373e",
-  "size": 673722,
-  "notes": "文件传输助手电脑端改为扫码登录：手机 App 扫码确认后进入网页，账号密码登录保留兜底",
-  "builtAt": "2026-12-04 22:42:38"
+  "versionCode": 60,
+  "versionName": "1.9.32",
+  "apk": "/YunXu-1.9.32.apk",
+  "sha256": "d0a6739aa8c2e6ee0aeb2d97be0e2dd8d25af150700bd1cc0ca46f818ac1d564",
+  "size": 677818,
+  "notes": "安全加固：修复静态目录路径穿越；token 签名纳入过期时间；记住密码与 E2E 私钥加密落盘；云端业务拒绝不再误回退本机并补回云端入口；OTA 安装前校验签名；明文发送与公钥变更提示；网页文件名转义防 XSS",
+  "builtAt": "2026-12-04 23:10:16"
 }
