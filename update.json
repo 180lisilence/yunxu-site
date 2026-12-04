@@ -2,8 +2,8 @@
   "versionCode": 57,
   "versionName": "1.9.29",
   "apk": "/YunXu-1.9.29.apk",
-  "sha256": "54a5391bba000d4dd5fd29dcec6a5f5b9bb44576664d9b3bd391065a42406b6c",
+  "sha256": "c0721379894fb51c875e6b5b2adc20cfddec11a53d9d13f69f8cb6627c7baf3d",
   "size": 673722,
-  "notes": "官网入口切换到 GitHub Pages 静态站点；关于页与反馈页链接更新",
-  "builtAt": "2026-12-04 15:16:35"
+  "notes": "官网入口切换 GitHub Pages；注册模式下密码规则与确认密码框显隐修正",
+  "builtAt": "2026-12-04 16:40:15"
 }
