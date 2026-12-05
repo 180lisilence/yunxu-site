@@ -1,7 +1,16 @@
 {
   "updated": "2026-12-05",
-  "count": 61,
+  "count": 62,
   "items": [
+    {
+      "version": "1.9.36",
+      "tag": "v1.9.36",
+      "size": 681914,
+      "date": "2026-12-05",
+      "url": "https://raw.githubusercontent.com/180lisilence/yunshen-apks/main/apk/YunXu-1.9.36.apk",
+      "notes": "新增首次启动用户协议与隐私政策概要，同意后方可进入应用；原收尾公告调整为联网更新公告，标题与正文取自更新源；深色主题文字对比度修复",
+      "sha256": "f53c75d3866eeaf17a10d43a148346bf40d9c3e4256dfed3ab496ec4eb62fec1"
+    },
     {
       "version": "1.9.35",
       "tag": "v1.9.35",
