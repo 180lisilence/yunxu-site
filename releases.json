@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19 01:59",
-  "count": 68,
+  "updated": "2026-12-19 03:05",
+  "count": 69,
   "items": [
     {
       "version": "2.0.0",
@@ -12,12 +12,21 @@
       "sha256": "2e38010e70500369cfcb31760f4b0c54a0603a9b761bb1770cd7f77971075b4c"
     },
     {
+      "version": "1.9.41",
+      "tag": "v1.9.41",
+      "size": 690106,
+      "date": "2026-12-18",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.41/YunXu-1.9.41.apk",
+      "notes": "扫一扫页改版：暗色全屏取景，支持前后摄切换与闪光灯照亮；底部胶囊直达相册与我的二维码，可识别二维码、添加好友、登录电脑。",
+      "sha256": "fc909fe59c8af6e5c156343509c0ec8a1d86734369163ec7a8b9b513f84095f0"
+    },
+    {
       "version": "1.9.40",
       "tag": "v1.9.40",
       "size": 690106,
       "date": "2026-12-18",
       "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.40/YunXu-1.9.40.apk",
-      "notes": "新增太阳系风格全屏宇宙页：中心为自己，轨道环绕好友会话，可拖动旋转，点行星进入聊天；底部导航中间新增宇宙入口。",
+      "notes": "",
       "sha256": "ee8b305932207c5046a7eb295702de8daaf7d22fa18ea7e0776d31b80ce53897"
     },
     {
