@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19 03:05",
-  "count": 69,
+  "updated": "2026-12-21 10:05",
+  "count": 70,
   "items": [
     {
       "version": "2.0.0",
@@ -12,12 +12,21 @@
       "sha256": "2e38010e70500369cfcb31760f4b0c54a0603a9b761bb1770cd7f77971075b4c"
     },
     {
+      "version": "1.9.42",
+      "tag": "v1.9.42",
+      "size": 694202,
+      "date": "2026-12-21",
+      "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.42/YunXu-1.9.42.apk",
+      "notes": "1. 消息按序号(seq)同步，断线后按序号补缺口，避免同秒漏消息；2. 已收/已读两级回执，气泡角标区分已收、已读、未读；3. 会话设置可查看双方安全指纹，公钥变更时提醒核实；4. 网络失败自动退避重连，WebSocket 补心跳与读超时",
+      "sha256": "97f956b6bd7ee2da93069c19e8434702b1b61c824bc1cb5588e7f34c0052fab3"
+    },
+    {
       "version": "1.9.41",
       "tag": "v1.9.41",
       "size": 690106,
       "date": "2026-12-18",
       "url": "https://github.com/180lisilence/yunxu/releases/download/v1.9.41/YunXu-1.9.41.apk",
-      "notes": "扫一扫页改版：暗色全屏取景，支持前后摄切换与闪光灯照亮；底部胶囊直达相册与我的二维码，可识别二维码、添加好友、登录电脑。",
+      "notes": "",
       "sha256": "fc909fe59c8af6e5c156343509c0ec8a1d86734369163ec7a8b9b513f84095f0"
     },
     {
